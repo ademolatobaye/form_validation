@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM VALIDATION</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <div id="parent">
+
+        <div id="left">
+
+            <div id="divform">
+
+                <form method="post" onsubmit="return myform()"> <br>
+
+                    <fieldset>
+
+                        <legend><strong>CREATE AN ACCOUNT</strong></legend>
+
+                        <label for="">FULLNAME</label> <br>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your name"> <br><br>
+
+                        <label for="">EMAIL</label> <br>
+                        <input type="email" id="email" name="email" placeholder="Enter your email"> <br><br>
+
+                        <label for="">PASSWORD</label> <br>
+                        <input type="password" id="pass" name="pass" placeholder="Enter your password" oninput="check()"> <br><br>
+
+                        <label for="">CONFIRM PASSWORD</label> <br>
+                        <input type="password" id="pass2" name="pass2" placeholder="Confirm your password" oninput="check()">
+                        <span id="error"></span> <br><br>
+
+                        <button type="submit">SUBMIT</button>
+
+                    </fieldset>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <div id="right">
+
+        </div>
+
+    </div>
+    
+</body>
+</html>

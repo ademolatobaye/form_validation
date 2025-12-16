@@ -1,0 +1,60 @@
+#parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: black;
+}
+body{
+    font-family: calibri;
+}
+#left{
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    left: 0;
+    background-color: indigo;
+}
+#right{
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    right: 0;
+    background-size: cover;
+    background-image: url(image/nordwood-themes-kRNZiGKtz48-unsplash_1600x1067.jpg);
+}
+#divform{
+    position: absolute;
+    height: 75%;
+    width: 70%;
+    background-color: whitesmoke;
+    margin: 15%;
+    justify-self: center;
+    border-radius: 25px 0px 25px 0px;
+}
+fieldset{
+    border-radius: 25px;
+}
+legend{
+    text-align: center;
+    background-color: crimson;
+    border-radius: 25px;
+    color: white;
+}
+#error{
+    font-weight: bold;
+}
+input{
+    padding: 15px;
+    width: 410px;
+}
+button{
+    padding: 20px;
+    width: 445px;
+    color: white;
+    font-weight: bold;
+    outline: none;
+    border: 0;
+    background: linear-gradient(red, darkred);
+}
